@@ -1,5 +1,7 @@
 import swaggerJsdoc from "swagger-jsdoc";
 import swaggerUi from "swagger-ui-express";
+import dotenv from "dotenv";
+dotenv.config();
 
 // Cấu hình Swagger/OpenAPI 3.0
 const swaggerOptions = {
@@ -16,7 +18,7 @@ const swaggerOptions = {
         },
         servers: [
             {
-                url: "http://localhost:3001",
+                url: process.env.API_URL,
                 description: "Development Server",
             },
         ],
